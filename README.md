@@ -52,3 +52,6 @@ To simplify financial decision-making by transforming raw financial data into ac
 - Integration with live financial databases.
 
 <img width="1408" height="881" alt="Screenshot 2026-12-15 at 12 13 01 AM" src="https://github.com/user-attachments/assets/3ed62f19-9525-4ada-8da2-bd10b3351278" />
+
+<img width="1408" height="881" alt="Screenshot 2026-12-15 at 12 13 12 AM" src="https://github.com/user-attachments/assets/5e18fb66-6975-41df-ada9-540f3e6266b6" />
+
