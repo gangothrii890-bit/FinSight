@@ -50,3 +50,5 @@ To simplify financial decision-making by transforming raw financial data into ac
 - Exportable PDF financial reports.
 - Comparative business performance analysis.
 - Integration with live financial databases.
+
+<img width="1408" height="881" alt="Screenshot 2026-12-15 at 12 13 01 AM" src="https://github.com/user-attachments/assets/3ed62f19-9525-4ada-8da2-bd10b3351278" />
